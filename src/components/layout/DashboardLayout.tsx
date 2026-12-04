@@ -5,7 +5,7 @@ import Sidebar from "./Sidebar";
 type props = {
     children: React.ReactNode;}
 
-export default function DAshboardLayout({
+export default function DashboardLayout({
     children,
 }: props
 ) {
