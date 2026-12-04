@@ -1,8 +1,11 @@
 import {apiClient} from "./client";
 import type { User } from "../types/user";
 
-type UserResponse = {
+export type UserResponse = {
     users : User[];
+    total: number;
+    skip: number;
+    limit: number;
 }
 
 export const getUsers = async(): Promise< User[]> => {

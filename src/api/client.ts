@@ -1,6 +1,6 @@
 import axios from "axios";
 
 export const apiClient = axios.create({
-baseURL: "http://localhost:3000",
+baseURL: "https://dummyjson.com",
 timeout: 10000
 })

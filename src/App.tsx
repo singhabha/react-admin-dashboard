@@ -1,4 +1,4 @@
-import {Button, CssBaseline, Typography} from '@mui/material';
+import {CssBaseline, Typography} from '@mui/material';
 import {ThemeProvider} from '@mui/material/styles';
 
 import {getTheme} from  './theme/theme';

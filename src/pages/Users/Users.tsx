@@ -3,7 +3,7 @@ import {useQuery} from "@tanstack/react-query";
 import {getUsers} from "../../api/usersApi";
 
 export default function Users(){
-    const {data, isPending, isError, error} = useQuery({
+    const {data, isPending, isError} = useQuery({
         queryKey : ['users'],
         queryFn :  getUsers,
     })
